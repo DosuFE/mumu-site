@@ -1,57 +1,187 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Happy New Month My Love 💖</title>
-<link rel="stylesheet" href="index.css">
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="theme-color" content="#160d2b" />
+  <meta name="description" content="A special New Year 2027 message for Modupe, from her TEMILADE." />
+
+  <title>Happy New Year 2027, My Love 💖</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="index.css" />
 </head>
 
 <body>
+  <div class="ambient-glow glow-one"></div>
+  <div class="ambient-glow glow-two"></div>
+  <div class="ambient-glow glow-three"></div>
 
-<!-- 🎵 NIGERIAN LOVE INSTRUMENTAL -->
-<!-- 🎵 BACKGROUND LOVE SONG -->
-<audio id="bgMusic" loop>
-    <source src="/images/Kizz-Daniel-4-Days.mp3" type="audio/mpeg">
-</audio>
+  <div class="stars" id="stars"></div>
+  <div class="effects-container" id="effectsContainer"></div>
 
+  <main class="page-wrapper">
+    <header class="top-bar">
+      <a href="#" class="brand">T <span>&</span> M</a>
 
-<div class="container">
-    <button class="toggle-btn" onclick="toggleDark()">🌙</button>
+      <div class="top-actions">
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle theme"
+          title="Toggle theme"
+        >
+          ☀️
+        </button>
 
-    <h1>Happy New Month 💕</h1>
-    <h2>My Babe, TEMILADE 🌸</h2>
+        <button
+          class="icon-btn music-btn"
+          id="musicToggle"
+          aria-label="Play background music"
+          title="Play music"
+        >
+          ▶
+        </button>
+      </div>
+    </header>
 
-    <!-- TYPING TEXT -->
-    <p class="message" id="typingText"></p>
+    <section class="hero">
+      <div class="hero-label">
+        <span class="pulse-dot"></span>
+        A NEW CHAPTER BEGINS
+        <span class="pulse-dot"></span>
+      </div>
 
-    <!-- IMAGE SLIDER -->
-    <div class="slider">
-        <div class="slides">
-            <img src="/images/temi_1.jpeg">
-            <img src="/images/temi_2.jpeg">
-            <img src="/images/temi_3.jpeg">
-            <img src="/images/temi_4.jpeg">
+      <p class="year-text">WELCOME TO</p>
+
+      <h1 class="year-heading">
+        202<span>7</span>
+      </h1>
+
+      <div class="gold-line"></div>
+
+      <p class="hero-subtitle">
+        A beautiful year, another chapter of us.
+      </p>
+
+      <div class="love-names">
+        <span>My Love,</span>
+        <h2>MODUPE</h2>
+        <p>My forever TEMILADE 🌹</p>
+      </div>
+
+      <a href="#love-message" class="discover-btn">
+        Discover Your Message
+        <span>↓</span>
+      </a>
+    </section>
+
+    <section class="message-section" id="love-message">
+      <div class="section-heading">
+        <span class="small-heading">A LETTER FROM MY HEART</span>
+        <h2>To My Dearest <span>Modupe</span></h2>
+        <p>Words may never be enough, but let me try...</p>
+      </div>
+
+      <article class="message-card">
+        <div class="card-decoration decoration-top">✦</div>
+
+        <div class="heart-icon">💖</div>
+
+        <p class="message-intro">My beautiful Modupe,</p>
+
+        <p class="typing-message" id="typingText"></p>
+
+        <div class="signature">
+          <span>Forever and always,</span>
+          <h3>Your TEMILADE 💕</h3>
         </div>
-    </div>
 
-    <div class="btn">Forever Yours 💖</div>
+        <div class="card-decoration decoration-bottom">✦</div>
+      </article>
+    </section>
+
+    <section class="gallery-section">
+      <div class="section-heading">
+        <span class="small-heading">OUR LITTLE WORLD</span>
+        <h2>Beautiful <span>Memories</span></h2>
+        <p>Every picture holds a special place in my heart.</p>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery-frame">
+          <img src="./images/temi_1.jpeg" alt="A beautiful memory" />
+        </div>
+
+        <div class="gallery-frame">
+          <img src="./images/temi_2.jpeg" alt="A beautiful memory" />
+        </div>
+
+        <div class="gallery-frame">
+          <img src="./images/temi_3.jpeg" alt="A beautiful memory" />
+        </div>
+
+        <div class="gallery-frame">
+          <img src="./images/temi_4.jpeg" alt="A beautiful memory" />
+        </div>
+      </div>
+    </section>
+
+    <section class="wishes-section">
+      <div class="wish-card">
+        <span class="wish-icon">🌷</span>
+        <h3>More Happiness</h3>
+        <p>May your days be filled with laughter, peace and beautiful surprises.</p>
+      </div>
+
+      <div class="wish-card">
+        <span class="wish-icon">✨</span>
+        <h3>Greater Success</h3>
+        <p>May every dream you carry find its way into reality this year.</p>
+      </div>
+
+      <div class="wish-card">
+        <span class="wish-icon">❤️</span>
+        <h3>Endless Love</h3>
+        <p>May our bond grow stronger, deeper and more beautiful with time.</p>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <span class="closing-heart">♥</span>
+
+      <h2>One Year. One Love. <span>One TEMILADE.</span></h2>
+
+      <p>
+        Whatever this year brings, I pray we keep growing,
+        smiling and creating beautiful memories together.
+      </p>
+
+      <div class="closing-signature">
+        Happy New Year, My Love! 🥂
+      </div>
+
+      <p class="forever">I LOVE YOU, MODUPE. 💗</p>
+    </section>
 
     <footer>
-        © 2026 — From Your Love 💕 TEMILADE_GBEWATO
+      <p>Made with endless love for MODUPE</p>
+      <span>© 2027 — YOUR TEMILADE 💖</span>
     </footer>
-</div>
+  </main>
 
-<script src="./index.js"></script>
+  <audio id="bgMusic" loop preload="none">
+    <source src="./images/Kizz-Daniel-4-Days.mp3" type="audio/mpeg" />
+  </audio>
 
-<script>
-    window.addEventListener("click", () => {
-        const music = document.getElementById("bgMusic");
-        music.volume = 0.6;
-        music.play();
-    }, { once: true });
-</script>
-
+  <script src="./index.js"></script>
 </body>
 </html>
